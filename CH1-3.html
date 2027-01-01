@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -618,7 +620,7 @@ figure[data-kind="示意"] .trio-desc,figure[data-kind="互動"] .trio-desc{colo
 <div class="outcome-item">用 100 元預算從 20 個價值觀詞競標出前 5 大，並理解金額差異背後的訊號</div>
 <div class="outcome-item">填出 Ikigai 四圈（擅長 / 喜歡 / 賺錢 / 世界需要），找出至少 1 個 3 圈交集區</div>
 <div class="outcome-item">把價值觀前 5 大與 3 圈交集職位類型對照，確認方向與在乎的事是否對齊</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>為什麼不直接選 5 個，要用<em>拍賣</em>？</h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">有工作年資的人，九成不是不知道自己擅長什麼。卡住的是「我擅長的事，是我真正在乎的事嗎？」直接選 5 個太便宜——你會全勾「重要」。用 100 元競標，才會逼出你願意為它出多少的真實訊號。</p><p>小宇跟我說：「我做企劃 4 年，東西寫得出來，主管沒罵過我，但每天打開電腦，那個『要來了』的感覺越來越淡。」</p><p>我問他：「你最近一次覺得『這件事是我自己想做的』，是什麼時候？」他想了一下：「去年主導一個跨部門 campaign 的那兩個月。那兩個月我每天很晚走，但不覺得累——那個感覺跟平常不一樣。」</p><p>他擅長執行、擅長把事情寫清楚——但他真正在乎的可能是「影響力」「創意」「主導感」。<strong>過去 4 年，他被執行的節奏磨成另一個人。</strong></p><section data-kind="重點"><p>◆
+</div></figure><p data-kind="眉標">(01)</p><h2>為什麼不直接選 5 個，要用<em>拍賣</em>？</h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">有工作年資的人，九成不是不知道自己擅長什麼。卡住的是「我擅長的事，是我真正在乎的事嗎？」直接選 5 個太便宜——你會全勾「重要」。用 100 元競標，才會逼出你願意為它出多少的真實訊號。</p><p>小宇跟我說：「我做企劃 4 年，東西寫得出來，主管沒罵過我，但每天打開電腦，那個『要來了』的感覺越來越淡。」</p><p>我問他：「你最近一次覺得『這件事是我自己想做的』，是什麼時候？」他想了一下：「去年主導一個跨部門 campaign 的那兩個月。那兩個月我每天很晚走，但不覺得累——那個感覺跟平常不一樣。」</p><p>他擅長執行、擅長把事情寫清楚——但他真正在乎的可能是「影響力」「創意」「主導感」。<strong>過去 4 年，他被執行的節奏磨成另一個人。</strong></p><section data-kind="重點"><p>◆
 <strong>選 5 個太便宜，沒拍賣壓力你會全勾重要。</strong>100 元預算才會逼出「你願意為它出多少錢」這個訊號——金額本身就是「你願意為這個價值觀放棄什麼」的具象化。
 </p></section><p data-kind="眉標">(02)</p><h2>價值觀拍賣：20 詞 × 100 元預算</h2><p>紙卡上列出 20 個價值觀詞，每個起標 5 元。你有 100 元預算，分配給最多 5 個你最在乎的——<strong>金額可以不平均</strong>，這正是這個機制的設計核心。</p><h3>拍賣規則 操作說明</h3><p>100 元是你的「注意力預算」，強迫你排序真正在乎的事。</p><figure data-kind="示意"><div class="tool-list">
 <div class="tool-list-item"><span class="tool-check">✓</span>預算 100 元，每詞起標 5 元</div>

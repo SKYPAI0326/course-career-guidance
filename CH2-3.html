@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -613,7 +615,7 @@ figure[data-kind="示意"] li,figure[data-kind="互動"] li{margin-left:16px;mar
 <div class="outcome-item">能用「我要爭取什麼、能拿什麼交換」設計三條 lane 的條件談判</div>
 <div class="outcome-item">能用「3 個量化貢獻」回應「為什麼值這個價」</div>
 <div class="outcome-item">能完成一張條件談判卡（lane 選擇 / 核心訴求 / 開場句 / 結尾句草稿）</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>三個人，同一種<em>沉默</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">條件談判不是要你「強硬爭取」，是讓你把一個自己清楚、對方也說得通的交換方案放上桌。沉默不等於安全——不談也是一種選擇，但要清楚它的代價。</p><p>三個人，分別在 CH2-2 後的那個下午，遇到了同一種沉默。</p><table><tbody><tr><th>深耕線 · 小宇</th><td>績效面談快到了。他知道自己要留、要深耕，但想爭取的不只是「辛苦了繼續加油」——他要主導一個跨部門專案，或至少要到資源讓他能証明自己。問題是：「要求資源」跟「抱怨沒有發展空間」的邊界在哪裡？</td></tr><tr><th>內轉線 · 阿哲</th><td>技術主管口頭說「有意願讓他試 team lead」。CH2-2 腳本寫好了，但他還沒想清楚：職稱怎麼談？職責範圍怎麼框？如果主管說「先代理試試看，沒有職稱沒有加薪」，他要不要接？</td></tr><tr><th>轉職線 · 惠姊</th><td>收到第一家 B2B 行銷企劃的 offer，年薪 70 萬，比現薪 78 萬低。她知道轉職初期降薪很可能——但：這個數字該不該談？怎麼談才不會毀掉 offer？除了月薪，還有什麼可以爭取？</td></tr></tbody></table><p>這三個卡點，本質上是同一件事：<strong>條件談判</strong>。</p><p>「條件談判」不是「薪資談判」。薪資只是眾多可談的條件之一。你能談的包括：加薪（現職或 offer 議價）、資源（預算 / 工具 / 人力支援）、職責範圍（管什麼、不管什麼）、職稱（市場定位，不只是名片抬頭）、時間安排（試用期、檢視機制、回升路線）。</p><p><strong>核心問題只有兩個：我要爭取什麼？我能拿什麼交換？</strong></p><p data-kind="眉標">(02)</p><h2>進劇本之前：<em>4 個共通理解</em></h2><h3>01 條件談判 vs 薪資談判</h3><p>薪資談判是「爭取月薪 / 年薪數字」這個單一維度；條件談判是「爭取整個交換結構」。月薪談不動時，職稱 / 職責 / 學習預算 / 檢視機制都是合法籌碼。<strong>擴大可談範圍 = 擴大達成協議的可能性。</strong></p><h3>02 3 個量化貢獻 = 你的定價依據</h3><p>不論哪條 lane，「為什麼值這個價」的有效格式只有一種：<strong>具體成就 + 數字 + 對象</strong>。「我做了很多」「我有 X 年經驗」不是定價依據，對方聽到的是「平均水準」。（承接 CH2-1 能力證據包產出）</p><h3>03 談判是設計，不是爭吵</h3><p>好的條件談判不是「我要更多、你給不給」的拉鋸，是「我提出一個對雙方都說得通的交換方案」。對方（主管 / HR）也需要有東西去跟上面交代。<strong>幫對方找到一個能交代的理由，是條件談判最重要的技術。</strong></p><h3>04 不談的代價也是選擇</h3><p>「不談比較安全」是常見第一反應。不談的代價是：你接受了一個自己不完全滿意的條件，然後每天在那個條件下工作，把「不甘心」轉成「對工作失去動力」。<strong>不談也是一種選擇，但要清楚它的代價。</strong></p><section data-kind="重點"><p>◎
+</div></figure><p data-kind="眉標">(01)</p><h2>三個人，同一種<em>沉默</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">條件談判不是要你「強硬爭取」，是讓你把一個自己清楚、對方也說得通的交換方案放上桌。沉默不等於安全——不談也是一種選擇，但要清楚它的代價。</p><p>三個人，分別在 CH2-2 後的那個下午，遇到了同一種沉默。</p><table><tbody><tr><th>深耕線 · 小宇</th><td>績效面談快到了。他知道自己要留、要深耕，但想爭取的不只是「辛苦了繼續加油」——他要主導一個跨部門專案，或至少要到資源讓他能証明自己。問題是：「要求資源」跟「抱怨沒有發展空間」的邊界在哪裡？</td></tr><tr><th>內轉線 · 阿哲</th><td>技術主管口頭說「有意願讓他試 team lead」。CH2-2 腳本寫好了，但他還沒想清楚：職稱怎麼談？職責範圍怎麼框？如果主管說「先代理試試看，沒有職稱沒有加薪」，他要不要接？</td></tr><tr><th>轉職線 · 惠姊</th><td>收到第一家 B2B 行銷企劃的 offer，年薪 70 萬，比現薪 78 萬低。她知道轉職初期降薪很可能——但：這個數字該不該談？怎麼談才不會毀掉 offer？除了月薪，還有什麼可以爭取？</td></tr></tbody></table><p>這三個卡點，本質上是同一件事：<strong>條件談判</strong>。</p><p>「條件談判」不是「薪資談判」。薪資只是眾多可談的條件之一。你能談的包括：加薪（現職或 offer 議價）、資源（預算 / 工具 / 人力支援）、職責範圍（管什麼、不管什麼）、職稱（市場定位，不只是名片抬頭）、時間安排（試用期、檢視機制、回升路線）。</p><p><strong>核心問題只有兩個：我要爭取什麼？我能拿什麼交換？</strong></p><p data-kind="眉標">(02)</p><h2>進劇本之前：<em>4 個共通理解</em></h2><h3>01 條件談判 vs 薪資談判</h3><p>薪資談判是「爭取月薪 / 年薪數字」這個單一維度；條件談判是「爭取整個交換結構」。月薪談不動時，職稱 / 職責 / 學習預算 / 檢視機制都是合法籌碼。<strong>擴大可談範圍 = 擴大達成協議的可能性。</strong></p><h3>02 3 個量化貢獻 = 你的定價依據</h3><p>不論哪條 lane，「為什麼值這個價」的有效格式只有一種：<strong>具體成就 + 數字 + 對象</strong>。「我做了很多」「我有 X 年經驗」不是定價依據，對方聽到的是「平均水準」。（承接 CH2-1 能力證據包產出）</p><h3>03 談判是設計，不是爭吵</h3><p>好的條件談判不是「我要更多、你給不給」的拉鋸，是「我提出一個對雙方都說得通的交換方案」。對方（主管 / HR）也需要有東西去跟上面交代。<strong>幫對方找到一個能交代的理由，是條件談判最重要的技術。</strong></p><h3>04 不談的代價也是選擇</h3><p>「不談比較安全」是常見第一反應。不談的代價是：你接受了一個自己不完全滿意的條件，然後每天在那個條件下工作，把「不甘心」轉成「對工作失去動力」。<strong>不談也是一種選擇，但要清楚它的代價。</strong></p><section data-kind="重點"><p>◎
 <strong>三 lane 共用的 3 心法</strong><br/><br/>
 <strong>1. 先定義「我要爭取什麼」</strong>——談判前先排序：月薪 / 職稱 / 職責 / 資源 / 學習預算 / 時間彈性，哪個對你最重要？最高優先的那個才是核心訴求，其他是籌碼或讓步空間。用整張清單去談，通常什麼都談不到。<br/><br/>
 <strong>2. 量化貢獻是你的籌碼，不是求情</strong>——用「3 個量化貢獻」開口的人，姿態是「我有依據相信這個交換是合理的」。求情讓你被動，依據讓你對等。<br/><br/>
@@ -676,26 +678,23 @@ figure[data-kind="示意"] li,figure[data-kind="互動"] li{margin-left:16px;mar
 <blockquote>❌「我接受 70 萬，我知道轉職可能要降薪，沒關係的。希望我進去之後表現好，公司會看到。」</blockquote>
 <div class="lane-reason">為什麼 NG：(1)「沒關係的」是把談判籌碼全部放棄——你有現職、不急，這本身是談判優勢，但你自己消掉了 (2)「希望公司會看到」是把回升路線押在「對方主動做好事」，沒有寫進任何具體機制 (3) 沒有提出量化貢獻，HR 不知道為什麼 70 萬是個合理的起點</div>
 </div>
-</div></figure><p data-kind="眉標">(04)</p><h2>動手練習：<em>填一張條件談判卡</em></h2><p>從三條 lane 中選最像你情境的那條（深耕 / 內轉 / 轉職），用條件談判卡填寫你自己的版本。<strong>選「最近 3 個月最可能發生哪場談判」的那條，不是選「最想練的」。</strong></p><section data-kind="步驟" data-label="1"><h3>我要爭取的最重要一件事（1 行）</h3><p>月薪 / 職稱 / 職責 / 資源 / 學習預算——只選一個。三件都很重要時，問自己「哪一件如果沒拿到，我最不甘心」。</p></section><section data-kind="步驟" data-label="2"><h3>我的 3 個量化貢獻（每個 ≤ 1 行）</h3><p>格式：動詞 + 對象 + 數字或成果。直接從 CH2-1 能力證據包拿過來用。</p></section><section data-kind="步驟" data-label="3"><h3>我的開場句草稿（5-8 行）</h3><p>包含：3 個量化貢獻 + 核心訴求。不是只說「我想加薪 / 我想要這個機會」。</p></section><section data-kind="步驟" data-label="4"><h3>我的結尾句草稿（3-5 行）</h3><p>強制框架：(1) 我 ___ 天內給你回覆 (2) 同時請你確認：___ (3) 我們 ___ 時間對齊，可以嗎？</p></section><section data-kind="步驟" data-label="5"><h3>兩兩演練開場句 30 秒</h3><p>你口說演練，對方給 1 條回饋：「3 個量化貢獻夠不夠具體？」換邊。</p></section><p data-kind="看到">完成標準（self-check）</p><ul>
+</div></figure><p data-kind="眉標">(04)</p><h2>動手練習：<em>填一張條件談判卡</em></h2><p>從三條 lane 中選最像你情境的那條（深耕 / 內轉 / 轉職），用條件談判卡填寫你自己的版本。<strong>選「最近 3 個月最可能發生哪場談判」的那條，不是選「最想練的」。</strong></p><section data-kind="步驟" data-label="1"><h3>我要爭取的最重要一件事（1 行）</h3><p>月薪 / 職稱 / 職責 / 資源 / 學習預算——只選一個。三件都很重要時，問自己「哪一件如果沒拿到，我最不甘心」。</p></section><section data-kind="步驟" data-label="2"><h3>我的 3 個量化貢獻（每個 ≤ 1 行）</h3><p>格式：動詞 + 對象 + 數字或成果。直接從 CH2-1 能力證據包拿過來用。</p></section><section data-kind="步驟" data-label="3"><h3>我的開場句草稿（5-8 行）</h3><p>包含：3 個量化貢獻 + 核心訴求。不是只說「我想加薪 / 我想要這個機會」。</p></section><section data-kind="步驟" data-label="4"><h3>我的結尾句草稿（3-5 行）</h3><p>強制框架：(1) 我 ___ 天內給你回覆 (2) 同時請你確認：___ (3) 我們 ___ 時間對齊，可以嗎？</p></section><section data-kind="步驟" data-label="5"><h3>兩兩演練開場句 30 秒</h3><p>你口說演練，對方給 1 條回饋：「3 個量化貢獻夠不夠具體？」換邊。</p></section><section data-kind="看到"><p><strong>完成標準（self-check）</strong></p><ul>
 <li>從三條 lane 中選了 1 條，並能說出「為什麼這條最像我最近的情況」</li>
 <li>寫了 3 個量化貢獻，每個都有「動詞 + 對象 + 數字或成果」至少 2 個元素</li>
 <li>開場句包含「量化貢獻 + 核心訴求」，不是只說「我想加薪 / 我想要這個機會」</li>
 <li>結尾句有具體時間（幾天內 / 明天 / 週五）+ 對方要做的 1 件事</li>
 <li>口說演練了 1 次開場句（30 秒內講完）</li>
 <li>收到對方 1 條具體回饋（不是「整體不錯」這種空話）</li>
-</ul><p data-kind="眉標">(05)</p><h2>1 分鐘<em>反思</em></h2><figure data-kind="示意"><div class="reflection-block">
+</ul></section><p data-kind="眉標">(05)</p><h2>1 分鐘<em>反思</em></h2><figure data-kind="示意"><div class="reflection-block">
 <div class="reflection-label">寫下這兩個句子</div>
 <div class="reflection-prompt">在接下來最可能發生的那場談判裡，<strong>我要爭取的最重要一件事是</strong>：＿＿＿＿＿</div>
 <div class="reflection-prompt">我能拿來交換的，是：＿＿＿＿（至少 1 個量化貢獻 + 1 個我能讓步的地方）</div>
 <blockquote>方向不是越早決定越好，是越清楚越好。條件談判也一樣——不是越早開口越好，是越清楚自己要什麼、越清楚自己值什麼，越好。</blockquote>
-</div></figure><p data-kind="眉標">(07)</p><h2>常見錯誤<em>3 條</em></h2><section data-kind="重點"><p>錯誤 01
-核心訴求欄填了 3 件事——每件都說得不清楚
+</div></figure><p data-kind="眉標">(07)</p><h2>常見錯誤<em>3 條</em></h2><section data-kind="重點"><p><strong>錯誤 01</strong></p><p>核心訴求欄填了 3 件事——每件都說得不清楚
 學員把「談判清單」誤解成「談判目標」，把加薪 + 更大職責 + 職稱升一格全部並列。對方聽完不知道你今天最重要的訴求是什麼，心理反應是「這個人要很多」。<br/><strong>解法</strong>：先問「如果今天只能爭取一件事，你選哪個？」填卡時「核心訴求」欄限定 1 件事，其他列為「補充籌碼」。
-</p></section><section data-kind="重點"><p>錯誤 02
-開場句只有年資、沒有任何量化貢獻
+</p></section><section data-kind="重點"><p><strong>錯誤 02</strong></p><p>開場句只有年資、沒有任何量化貢獻
 學員知道要講可遷移技能，但在談判場景下腦子還是回到「我有年資 + 我有意願 + 請給機會」的框架。「做了 12 年行政」不是定價依據——對方聽到的是「他待很久了」，不是「他能做什麼、值多少」。<br/><strong>解法</strong>：劇本展示時，NG 版（「做了 12 年行政，希望給機會」）vs 正確版（3 個量化貢獻）並排對照，讓學員感受「對方聽到的感覺完全不同」。卡頓的學員引導回 CH2-1 能力證據包：「把那張 STAR 卡拿出來，3 條最強的直接照唸。」
-</p></section><section data-kind="重點"><p>錯誤 03
-結尾句「我回去想想」——沒有時間、沒有對方任務
+</p></section><section data-kind="重點"><p><strong>錯誤 03</strong></p><p>結尾句「我回去想想」——沒有時間、沒有對方任務
 學員把「禮貌」跟「有效結尾」搞混了。「我回去想想」在學員感覺是不施壓，但在主管 / HR 角度是「應徵者 / 下屬沒有主張」，而且沒有時間錨點代表談判可以無限期拖延。<br/><strong>解法</strong>：談判卡「結尾句草稿」欄加 3 個強制框架：(1) 「我 ___ 天內 / ___ 之前給你回覆」(2)「同時請你確認：___（對方的任務）」(3)「我們 ___ 時間對齊一下，可以嗎？」——照格式填，不需要原創。演練時觀察結尾句沒有時間錨點的學員，提示：「加一個具體時間——不是在催對方，是讓對方知道你有準備。」
 </p></section><p data-kind="眉標">(08)</p><h2>檢核題<em>（2 條）</em></h2><figure data-kind="示意"><div class="quiz-item">
 <div class="quiz-q">Q1 · 概念驗證：以下四個開場句，哪一個最符合「條件談判」的正確姿態？</div>

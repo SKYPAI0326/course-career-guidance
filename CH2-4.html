@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -621,7 +623,7 @@ figure[data-kind="示意"] td:first-child,figure[data-kind="互動"] td:first-ch
 <div class="outcome-item">能說出「行動實驗」三要素：低風險 / 可驗證 / 不需先離職</div>
 <div class="outcome-item">能為所選路徑（深耕 / 內轉 / 轉職）寫出行動 + 驗證指標 + 喊停條件 3 欄</div>
 <div class="outcome-item">能確認今天 4 件帶走清單完整，並知道 PRAC2 課後 1 週內要做什麼</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>三個工具做完，<em>然後呢？</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">下午三個工具完成了——能力證據包、關鍵對話腳本、條件談判。方向想清楚了，工具準備好了，但如果「下一步」懸在那邊沒有具體行動，一週之後大概又回到原點。這個單元解決的就是：下一步不是決定，是驗證。</p><p>小宇知道自己的 STAR 戰功怎麼說，也練過了怎麼跟主管爭取更大的職責。阿哲準備好了內部轉任訪談的腳本，也想清楚了調動到管理線的條件要怎麼談。惠姊有了 2 段量化的行銷成果，也練習過外部面試的核心題。</p><p>但三個人都面對同一個問題：<strong>然後呢？</strong></p><table><tbody><tr><th>深耕線 · 小宇</th><td>方向是深耕現職、爭取舞台，但「要跟主管談」這件事到底什麼時候做？做了之後怎麼判斷「這個方向是對的」？</td></tr><tr><th>內轉線 · 阿哲</th><td>方向是內轉管理，但他不確定公司有沒有機會、也不確定自己真的喜歡帶人。先做什麼，才能在 30 天後有一個清楚的判斷？</td></tr><tr><th>轉職線 · 惠姊</th><td>方向是往行銷企劃走，但她不知道「行政 12 年、沒有行銷作品集」這個條件，市場怎麼看她。不投看看，怎麼知道？</td></tr></tbody></table><p>很多人在這裡的反應是：「那就看要不要動」。然後這個「要不要動」懸在那邊，一週過去、一個月過去，變成每隔一陣子就翻出來再想一次的循環。</p><p><strong>下一步不是決定——是驗證。</strong> 你不需要現在決定要深耕還是內轉還是轉職。你需要的是一個低風險的 30 天行動，讓你觀察到真實的反應——市場反應、主管反應、還有你自己對「做這件事的感受」。</p><p data-kind="眉標">(02)</p><h2>行動實驗框架：<em>三要素</em></h2><p>30 天行動實驗的設計原則：在有現職保護下，用一個可以觀察到結果的行動，去測試你選的方向。不是全力投入，是低成本探測。不是一次性決定，是第一輪驗證。</p><h3>(01) 低風險</h3><p>30 天內可以觀察到反應，不裸辭，不大量投入時間或金錢。你還在職 = 你有現金流、有議價權、有退路。裸辭之後這三件事全部失去，而你還沒有足夠的資訊知道下一步。低風險的本質是「保留選擇權」。</p><h3>(02) 驗證指標</h3><p>30 天結束時，什麼叫「這個方向值得繼續」？指標要具體、可觀察，不能是「感覺更清楚了」這種主觀。範例：「主管答應讓我主導跨部門專案」「投 3 個目標職位，至少 1 個有回音」。沒有指標 = 30 天後不知道怎麼評估結果。</p><h3>(03) 喊停條件</h3><p>什麼訊號出現，代表這個方向需要重新評估（而不是繼續衝）？喊停不等於失敗，是用來保護你不在錯誤的路上耗太久。範例：「主管直接反對且沒有替代方案」「投 3 個職位全部石沉大海」。</p><h3>(04) 行動實驗 ≠ 執行計畫</h3><p>好的實驗比好的決定更有用，因為實驗產生的資訊讓你下一個決定更清楚。實驗允許失敗——失敗本身就是資訊。什麼時候不需要行動實驗？你已經非常確定方向，且已有明確機會（如已有 offer 在手）。那種情況需要的是執行計畫，不是行動實驗。</p><section data-kind="重點"><p>—
+</div></figure><p data-kind="眉標">(01)</p><h2>三個工具做完，<em>然後呢？</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">下午三個工具完成了——能力證據包、關鍵對話腳本、條件談判。方向想清楚了，工具準備好了，但如果「下一步」懸在那邊沒有具體行動，一週之後大概又回到原點。這個單元解決的就是：下一步不是決定，是驗證。</p><p>小宇知道自己的 STAR 戰功怎麼說，也練過了怎麼跟主管爭取更大的職責。阿哲準備好了內部轉任訪談的腳本，也想清楚了調動到管理線的條件要怎麼談。惠姊有了 2 段量化的行銷成果，也練習過外部面試的核心題。</p><p>但三個人都面對同一個問題：<strong>然後呢？</strong></p><table><tbody><tr><th>深耕線 · 小宇</th><td>方向是深耕現職、爭取舞台，但「要跟主管談」這件事到底什麼時候做？做了之後怎麼判斷「這個方向是對的」？</td></tr><tr><th>內轉線 · 阿哲</th><td>方向是內轉管理，但他不確定公司有沒有機會、也不確定自己真的喜歡帶人。先做什麼，才能在 30 天後有一個清楚的判斷？</td></tr><tr><th>轉職線 · 惠姊</th><td>方向是往行銷企劃走，但她不知道「行政 12 年、沒有行銷作品集」這個條件，市場怎麼看她。不投看看，怎麼知道？</td></tr></tbody></table><p>很多人在這裡的反應是：「那就看要不要動」。然後這個「要不要動」懸在那邊，一週過去、一個月過去，變成每隔一陣子就翻出來再想一次的循環。</p><p><strong>下一步不是決定——是驗證。</strong> 你不需要現在決定要深耕還是內轉還是轉職。你需要的是一個低風險的 30 天行動，讓你觀察到真實的反應——市場反應、主管反應、還有你自己對「做這件事的感受」。</p><p data-kind="眉標">(02)</p><h2>行動實驗框架：<em>三要素</em></h2><p>30 天行動實驗的設計原則：在有現職保護下，用一個可以觀察到結果的行動，去測試你選的方向。不是全力投入，是低成本探測。不是一次性決定，是第一輪驗證。</p><h3>(01) 低風險</h3><p>30 天內可以觀察到反應，不裸辭，不大量投入時間或金錢。你還在職 = 你有現金流、有議價權、有退路。裸辭之後這三件事全部失去，而你還沒有足夠的資訊知道下一步。低風險的本質是「保留選擇權」。</p><h3>(02) 驗證指標</h3><p>30 天結束時，什麼叫「這個方向值得繼續」？指標要具體、可觀察，不能是「感覺更清楚了」這種主觀。範例：「主管答應讓我主導跨部門專案」「投 3 個目標職位，至少 1 個有回音」。沒有指標 = 30 天後不知道怎麼評估結果。</p><h3>(03) 喊停條件</h3><p>什麼訊號出現，代表這個方向需要重新評估（而不是繼續衝）？喊停不等於失敗，是用來保護你不在錯誤的路上耗太久。範例：「主管直接反對且沒有替代方案」「投 3 個職位全部石沉大海」。</p><h3>(04) 行動實驗 ≠ 執行計畫</h3><p>好的實驗比好的決定更有用，因為實驗產生的資訊讓你下一個決定更清楚。實驗允許失敗——失敗本身就是資訊。什麼時候不需要行動實驗？你已經非常確定方向，且已有明確機會（如已有 offer 在手）。那種情況需要的是執行計畫，不是行動實驗。</p><section data-kind="重點"><p>—
 這 4 個概念合起來就是一個完整的 30 天行動實驗：低風險 + 可驗證 + 有喊停條件，給你 30 天後更清楚的方向判斷。它不是「轉職計畫」，不是「深耕計畫」，是一個<strong>用來取得資訊的探測器</strong>。
 </p></section><p data-kind="眉標">(03)</p><h2>三條 lane，<em>各一個行動實驗</em></h2><p>依你在 CH1-6 選的路徑，找最像自己的那條。三個實驗都有具體的行動、驗證指標、喊停條件。</p><figure data-kind="示意"><div class="lane-block">
 <div class="lane-eyebrow">深耕線 · 小宇 · B2B 行銷企劃，4 年</div>
@@ -695,22 +697,19 @@ figure[data-kind="示意"] td:first-child,figure[data-kind="互動"] td:first-ch
 </tr>
 </table>
 <div class="lane-insight">這個實驗驗證的核心問題是：她的能力證據包能不能讓市場看見「行政 12 年可以換算成行銷企劃需要的某些能力」？30 天後她會有真實的市場回饋，而不只是自己猜。</div>
-</div></figure><p data-kind="眉標">(04)</p><h2>動手寫你的<em> 30 天實驗</em>（15 min）</h2><p>根據 CH1-6 選的方向（深耕 / 內轉 / 轉職），寫出你自己的 30 天行動實驗。填完後和對面學員交換，相互確認 3 欄是否齊全。</p><table><tbody><tr><th>Step 1 · 2 min</th><td>確認你在 CH1-6 選的是深耕 / 內轉 / 轉職？翻到實驗卡背面看三 lane 示範各一個，找最像你的那條，作為參考起點。</td></tr><tr><th>Step 2 · 10 min</th><td>填 4 欄：「行動」欄用「動詞 + 對象 + 數字」格式（如「約 3 場資訊訪談」「投 3 個目標職位」）；「驗證指標」寫可以觀察的事，不是「感覺更清楚」；「喊停條件」寫真實可能在 30 天內發生的情況。</td></tr><tr><th>Step 3 · 3 min</th><td>和對面學員交換，對方確認三點：「行動」欄有具體動詞 + 對象 + 數字？「驗證指標」是可以被另一個人觀察到的事，而不只是你自己知道？「喊停條件」是真實可能在 30 天內出現的情況，而不是只有世界末日才發生？</td></tr></tbody></table><p data-kind="看到">完成標準（self-check）</p><ul>
+</div></figure><p data-kind="眉標">(04)</p><h2>動手寫你的<em> 30 天實驗</em>（15 min）</h2><p>根據 CH1-6 選的方向（深耕 / 內轉 / 轉職），寫出你自己的 30 天行動實驗。填完後和對面學員交換，相互確認 3 欄是否齊全。</p><table><tbody><tr><th>Step 1 · 2 min</th><td>確認你在 CH1-6 選的是深耕 / 內轉 / 轉職？翻到實驗卡背面看三 lane 示範各一個，找最像你的那條，作為參考起點。</td></tr><tr><th>Step 2 · 10 min</th><td>填 4 欄：「行動」欄用「動詞 + 對象 + 數字」格式（如「約 3 場資訊訪談」「投 3 個目標職位」）；「驗證指標」寫可以觀察的事，不是「感覺更清楚」；「喊停條件」寫真實可能在 30 天內發生的情況。</td></tr><tr><th>Step 3 · 3 min</th><td>和對面學員交換，對方確認三點：「行動」欄有具體動詞 + 對象 + 數字？「驗證指標」是可以被另一個人觀察到的事，而不只是你自己知道？「喊停條件」是真實可能在 30 天內出現的情況，而不是只有世界末日才發生？</td></tr></tbody></table><section data-kind="看到"><p><strong>完成標準（self-check）</strong></p><ul>
 <li>「行動」欄有具體動詞 + 對象 + 數字（不是「開始準備」「積極嘗試」這種模糊）</li>
 <li>「低風險設計」說明了你不需要先離職就能做這件事</li>
 <li>「驗證指標」是 30 天後可以觀察到的具體事件（不是「我感覺更清楚了」）</li>
 <li>「喊停條件」是真實可能發生的情況（不是「完全不可能」的假設性事件）</li>
 <li>你的實驗對應到 CH1-6 選的路徑（深耕學員的實驗不是「投履歷」，轉職學員的實驗不是「找主管爭取舞台」）</li>
-</ul><section data-kind="重點"><p>—
+</ul></section><section data-kind="重點"><p>—
 <strong>卡關備案：</strong>想不到行動 → 翻實驗卡背面，選最像你路徑的那個改一改，不需要從零設計。想不到驗證指標 → 問自己「30 天結束，什麼叫我有收穫？」想不到喊停條件 → 通常是「我做了沒有感覺」或「外部回應全是否定」兩種。
-</p></section><p data-kind="眉標">(06)</p><h2>常見錯誤 3 條</h2><section data-kind="重點"><p>錯誤 01
-「行動」欄寫的是宣示，不是行動
+</p></section><p data-kind="眉標">(06)</p><h2>常見錯誤 3 條</h2><section data-kind="重點"><p><strong>錯誤 01</strong></p><p>「行動」欄寫的是宣示，不是行動
 「認真思考自己的方向」「找時間好好規劃」「下週開始行動」——整個欄位都是態度，沒有具體動作。30 天後不知道做了什麼，也不知道怎麼評估。行動 = 動詞 + 對象 + 數字（如「約 TL 1 場 30 分鐘資訊訪談」「投 3 個目標職位」「做 1 份模擬企劃」）。宣示 = 「積極了解內轉機會」「認真準備轉職」。配對確認 checklist 加 1 條：「行動欄有沒有動詞 + 對象 + 數字」，有則通過，沒有則退回重填。
-</p></section><section data-kind="重點"><p>錯誤 02
-「驗證指標」是主觀感受，不可觀察
+</p></section><section data-kind="重點"><p><strong>錯誤 02</strong></p><p>「驗證指標」是主觀感受，不可觀察
 「感覺更清楚了」「覺得這個方向是對的」「心裡有把握了」——全是內在狀態，兩個人都說不清楚怎麼確認。感受是輸入（數據），不是評估標準（指標）。今天心情好覺得值得、昨天心情差覺得沒希望——這種波動不是驗證，是情緒。好的驗證指標要有一個外部錨點：「主管答應了」「對方給了正面回饋」「投出去有人回應」「做這件事的過程沒有明顯的抗拒感（不是厭煩到拖延 2 週才動工）」。
-</p></section><section data-kind="重點"><p>錯誤 03
-「喊停條件」設定太高，等於沒有設定
+</p></section><section data-kind="重點"><p><strong>錯誤 03</strong></p><p>「喊停條件」設定太高，等於沒有設定
 「如果完全沒有任何進展」「如果一切都失敗了」——設定太高的喊停條件等於虛設，學員會在「還沒到最壞」的情況下一直繼續，繞不出來。好的喊停條件通常是「一個明確的外部訊號或內在訊號的 2-3 次重複」——如「主管拒絕且無替代方案」「3 個職位全部沒有回音」「做了這件事 3 次以上都感到厭煩」。喊停不等於放棄方向，是暫停這條路去補資訊。
 </p></section><p data-kind="眉標">(07)</p><h2>結訓：<em>4 件帶走 + PRAC2</em></h2><p>打開你今天的 4 件產出。這 4 件是今天結束必須帶走的最低交付——不是「希望做完的」，是「今天結束就要有」。</p><table>
 <thead>
